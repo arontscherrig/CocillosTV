@@ -1,7 +1,7 @@
 {
   "source": "https://restaurant-simplon.ch/wochenmenue/",
-  "week": "23. November 2026 – 29. November 2026",
-  "updatedAt": "2026-11-24T17:49:41Z",
+  "week": "30. November 2026 – 6. Dezember 2026",
+  "updatedAt": "2026-12-02T02:40:04Z",
   "days": [
     {
       "day": "Montag",
@@ -15,13 +15,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Saftige Pouletbrust an cremiger Paprikasauce dazu knusprige Rösti und Gemüse"
+          "dish": "Beef-Burrito mit Reis, Bohnen und Paprika"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Pasta an hausgemachtem Basilikum-Pesto mit Cherrytomaten und Parmesanflocken"
+          "dish": "Pasta an Kürbissauce mit gerösteten Kürbiskernen und Parmesanflocken"
         }
       ]
     },
@@ -32,13 +32,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Saftiger Rindshamburger mit Cheddar und hausgemachter Sauce dazu Pommes"
+          "dish": "Poulet-Satay-Spiesse an sweet & sour Sauce dazu Jasminreis und Wokgemüse"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Pasta an hausgemachtem Basilikum-Pesto mit Cherrytomaten und Parmesanflocken"
+          "dish": "Pasta an Kürbissauce mit gerösteten Kürbiskernen und Parmesanflocken"
         }
       ]
     },
@@ -49,13 +49,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Poulet-Cordonbleu dazu Ofenkartoffel und Gemüse"
+          "dish": "Geschmorte Kalbshaxe an Bratenjus dazu Kartoffelstock und glasierte Karotten"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Cremiges Tomatenrisotto mit getrockneten Tomaten und Parmesanflocken"
+          "dish": "Steinpilzrisotto mit gebratenen Champignons und Parmesanflocken"
         }
       ]
     },
@@ -66,13 +66,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Gebratenes Fischfilet an Zitronenbutter dazu Kräuterreis und Gemüse"
+          "dish": "Langsam gegartes Beef Brisket dazu Ofenkartoffel und Gemüse"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Cremiges Tomatenrisotto mit getrockneten Tomaten und Parmesanflocken"
+          "dish": "Steinpilzrisotto mit gebratenen Champignons und Parmesanflocken"
         }
       ]
     }
