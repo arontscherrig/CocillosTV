@@ -1,7 +1,7 @@
 {
   "source": "https://restaurant-simplon.ch/wochenmenue/",
-  "week": "30. November 2026 – 6. Dezember 2026",
-  "updatedAt": "2026-12-02T02:40:04Z",
+  "week": "7. Dezember 2026 – 13. Dezember 2026",
+  "updatedAt": "2026-12-08T18:33:12Z",
   "days": [
     {
       "day": "Montag",
@@ -15,13 +15,7 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Beef-Burrito mit Reis, Bohnen und Paprika"
-        },
-        {
-          "name": "Menü 2",
-          "price": "18 CHF",
-          "starter": "Tagesvorspeise",
-          "dish": "Pasta an Kürbissauce mit gerösteten Kürbiskernen und Parmesanflocken"
+          "dish": "Gebratene Pouletbrust dazu Tomatenspaghetti"
         }
       ]
     },
@@ -32,13 +26,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Poulet-Satay-Spiesse an sweet & sour Sauce dazu Jasminreis und Wokgemüse"
+          "dish": "Rindsragout an Bratenjus dazu Kartoffelstock"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Pasta an Kürbissauce mit gerösteten Kürbiskernen und Parmesanflocken"
+          "dish": "Pasta an Zitronenrahmsauce mit Blattspinat und Parmesanflocken"
         }
       ]
     },
@@ -49,13 +43,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Geschmorte Kalbshaxe an Bratenjus dazu Kartoffelstock und glasierte Karotten"
+          "dish": "Kalbsbratwurst an Zwiebelsauce dazu knusprige Rösti"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Steinpilzrisotto mit gebratenen Champignons und Parmesanflocken"
+          "dish": "Lauchrisotto mit gerösteten Baumnüssen und Parmesanflocken"
         }
       ]
     },
@@ -66,13 +60,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Langsam gegartes Beef Brisket dazu Ofenkartoffel und Gemüse"
+          "dish": "Gebratenes Fischfilet an Dillrahmsauce dazu Salzkartoffel und Brokkoli"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Steinpilzrisotto mit gebratenen Champignons und Parmesanflocken"
+          "dish": "Lauchrisotto mit gerösteten Baumnüssen und Parmesanflocken"
         }
       ]
     }
