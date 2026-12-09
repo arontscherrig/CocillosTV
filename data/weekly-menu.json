@@ -1,7 +1,7 @@
 {
   "source": "https://restaurant-simplon.ch/wochenmenue/",
   "week": "7. Dezember 2026 – 13. Dezember 2026",
-  "updatedAt": "2026-12-08T18:33:12Z",
+  "updatedAt": "2026-12-09T21:06:44Z",
   "days": [
     {
       "day": "Montag",
@@ -44,23 +44,6 @@
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
           "dish": "Kalbsbratwurst an Zwiebelsauce dazu knusprige Rösti"
-        },
-        {
-          "name": "Menü 2",
-          "price": "18 CHF",
-          "starter": "Tagesvorspeise",
-          "dish": "Lauchrisotto mit gerösteten Baumnüssen und Parmesanflocken"
-        }
-      ]
-    },
-    {
-      "day": "Freitag",
-      "menus": [
-        {
-          "name": "Menü 1",
-          "price": "19 CHF",
-          "starter": "Tagesvorspeise",
-          "dish": "Gebratenes Fischfilet an Dillrahmsauce dazu Salzkartoffel und Brokkoli"
         },
         {
           "name": "Menü 2",
