@@ -1,7 +1,7 @@
 {
   "source": "https://restaurant-simplon.ch/wochenmenue/",
-  "week": "7. Dezember 2026 – 13. Dezember 2026",
-  "updatedAt": "2026-12-09T21:06:44Z",
+  "week": "14. Dezember 2026 – 20. Dezember 2026",
+  "updatedAt": "2026-12-15T01:52:25Z",
   "days": [
     {
       "day": "Montag",
@@ -15,7 +15,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Gebratene Pouletbrust dazu Tomatenspaghetti"
+          "dish": "Gebratene Pouletbrust dazu Kartoffel-Wedges und Gemüse"
+        },
+        {
+          "name": "Menü 2",
+          "price": "18 CHF",
+          "starter": "Tagesvorspeise",
+          "dish": "Gnocchi Alla Sorrentina mit Tomatensauce, Mozzarella und Basilikum"
         }
       ]
     },
@@ -26,13 +32,13 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Rindsragout an Bratenjus dazu Kartoffelstock"
+          "dish": "Rindsgeschnetzeltes Stroganoff dazu Butterspätzli"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Pasta an Zitronenrahmsauce mit Blattspinat und Parmesanflocken"
+          "dish": "Gnocchi Alla Sorrentina mit Tomatensauce, Mozzarella und Basilikum"
         }
       ]
     },
@@ -43,13 +49,30 @@
           "name": "Menü 1",
           "price": "19 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Kalbsbratwurst an Zwiebelsauce dazu knusprige Rösti"
+          "dish": "Kalbsgeschnetzeltes an Champignonrahmsauce dazu knusprige Rösti"
         },
         {
           "name": "Menü 2",
           "price": "18 CHF",
           "starter": "Tagesvorspeise",
-          "dish": "Lauchrisotto mit gerösteten Baumnüssen und Parmesanflocken"
+          "dish": "Spaghetti Bolognese Rindshckfleisch mit Parmesanflocken"
+        }
+      ]
+    },
+    {
+      "day": "Freitag",
+      "menus": [
+        {
+          "name": "Menü 1",
+          "price": "19 CHF",
+          "starter": "Tagesvorspeise",
+          "dish": "Zanderknusperli dazu Ofenkartoffel und Blattspinat"
+        },
+        {
+          "name": "Menü 2",
+          "price": "18 CHF",
+          "starter": "Tagesvorspeise",
+          "dish": "Spaghetti Bolognese Rindshckfleisch mit Parmesanflocken"
         }
       ]
     }
