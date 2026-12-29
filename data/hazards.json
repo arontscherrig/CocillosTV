@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T11:24:40.990Z",
+  "generatedAt": "2026-12-29T18:58:11.624Z",
   "fire": {
     "status": "ok",
     "source": "BAFU und Kantone",
@@ -221,11 +221,11 @@
     "sourceUrl": "https://www.slf.ch/de/lawinenbulletin-und-schneesituation/",
     "bulletins": [
       {
-        "id": "565c0fd4-f1d5-4f01-a20a-3b0076682296",
+        "id": "f44649b2-de99-4b44-8a24-ac51f78933a5",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5214",
@@ -234,24 +234,11 @@
         ]
       },
       {
-        "id": "f779e9bf-e6ab-49a8-8ba8-05293c7c62b2",
+        "id": "f4379fab-11d8-4351-998f-e4255e5e3401",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-5216",
-            "name": "Zervreila"
-          }
-        ]
-      },
-      {
-        "id": "1ed958c5-1a04-40d9-9515-bba9d1d7b774",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5221",
@@ -260,11 +247,11 @@
         ]
       },
       {
-        "id": "e86f56be-fba7-4255-8d0c-ed561217f88c",
+        "id": "aacef687-7d2a-4f78-86eb-f074c590fa20",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5222",
@@ -273,24 +260,11 @@
         ]
       },
       {
-        "id": "7b5fff79-fc9a-488b-9fbf-caf9d1a80835",
+        "id": "7d60e7af-5866-4719-9f5f-8c86b9e194b6",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-5223",
-            "name": "Rheinwald"
-          }
-        ]
-      },
-      {
-        "id": "43d43ccf-658c-4220-866a-48b43b2fa8be",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5231",
@@ -299,11 +273,11 @@
         ]
       },
       {
-        "id": "2127ad36-df4c-4bb2-9d5e-b008823b8720",
+        "id": "d49fd051-e7ba-488b-b446-49523abcc9c0",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5232",
@@ -312,24 +286,11 @@
         ]
       },
       {
-        "id": "8f73b6df-f66f-467c-8f8f-d51e7d8e8b4c",
+        "id": "b06a26a6-8cb0-46a1-9623-37f618ef3f9d",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-5233",
-            "name": "Avers"
-          }
-        ]
-      },
-      {
-        "id": "b8d758ff-3f96-4f63-92e1-c5e2cc20b762",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5234",
@@ -338,11 +299,11 @@
         ]
       },
       {
-        "id": "9567b8dc-cbc3-4ac0-a2e3-b954323c2b12",
+        "id": "bfff5675-7a80-4c01-a2ea-1bc4e32ab80e",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7111",
@@ -351,11 +312,11 @@
         ]
       },
       {
-        "id": "2e5d6ec6-b921-42ea-8944-bed55226084c",
+        "id": "b1a14f2c-2abc-453a-8952-986b0f5d748b",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7112",
@@ -364,11 +325,11 @@
         ]
       },
       {
-        "id": "c75b45a3-02fe-42c1-8187-6ac4b175c42e",
+        "id": "6d293a2e-732c-46a1-a06f-d3c0da377e15",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7113",
@@ -377,11 +338,11 @@
         ]
       },
       {
-        "id": "f3280e38-2eb4-407b-b26c-1311c13b65e4",
+        "id": "c028a1d7-def7-4c3b-9fc2-d0f37053f515",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7114",
@@ -390,11 +351,11 @@
         ]
       },
       {
-        "id": "0f10710b-51c2-4e9c-9fa7-10a98df7de60",
+        "id": "e59f295f-0e75-4f57-a343-2e254ea86a18",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7115",
@@ -403,50 +364,11 @@
         ]
       },
       {
-        "id": "72dca71c-bdf6-4654-987f-999668501a7c",
+        "id": "8ce537bd-7e21-4774-b2e6-47b3b5e86700",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-7125",
-            "name": "Val dal Spöl"
-          }
-        ]
-      },
-      {
-        "id": "fef40898-8705-465a-93b7-b3b593e56798",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-7126",
-            "name": "Val S-charl"
-          }
-        ]
-      },
-      {
-        "id": "2adb62ef-f784-4961-a173-e15af64ec333",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-7221",
-            "name": "Oberes Puschlav"
-          }
-        ]
-      },
-      {
-        "id": "62e5d13e-3db3-4dae-9229-01fdbece12de",
-        "mainValue": "considerable",
-        "level": 3,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7231",
@@ -455,89 +377,11 @@
         ]
       },
       {
-        "id": "73f01be7-f4ff-4328-a83b-3ef7f5b5fd26",
+        "id": "2eec4857-3471-43b9-95c5-99d12417dfb6",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2224",
-            "name": "Südliche Urseren"
-          }
-        ]
-      },
-      {
-        "id": "21dfb0b0-5599-4fb2-9a52-d8b42bf87027",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-4231",
-            "name": "Nördliches Simplon Gebiet"
-          }
-        ]
-      },
-      {
-        "id": "0674729c-4275-43dc-86bd-38e38ef8730a",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-4232",
-            "name": "Südliches Simplon Gebiet"
-          }
-        ]
-      },
-      {
-        "id": "71120046-c6ad-43c8-b4cb-28e16676438b",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-4242",
-            "name": "Binntal"
-          }
-        ]
-      },
-      {
-        "id": "9482f53c-ec19-4fc2-a0ce-99993cc94880",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-4244",
-            "name": "Südliches Obergoms"
-          }
-        ]
-      },
-      {
-        "id": "effe5fc5-7046-4c43-9e55-61918dc26cf4",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-5113",
-            "name": "Westliche Silvretta"
-          }
-        ]
-      },
-      {
-        "id": "f72e41e6-426b-4ff9-8505-c566112a5bf0",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5122",
@@ -546,11 +390,11 @@
         ]
       },
       {
-        "id": "474d896f-c9e3-4d5b-abb3-e64f1ff39b27",
+        "id": "aeef797d-f302-49e4-b617-bcf00f4c772f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5123",
@@ -559,180 +403,50 @@
         ]
       },
       {
-        "id": "2fa5b156-1f63-4b02-9462-256f25820d02",
+        "id": "3ba6eb70-7098-4dbb-98ba-6cecfcef0822",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-5212",
-            "name": "Südliches Tavetsch"
+            "id": "CH-5216",
+            "name": "Zervreila"
           }
         ]
       },
       {
-        "id": "bf29feb3-616a-4a48-b8d3-c22712d30cc8",
+        "id": "ef9302d7-bd63-40bc-94be-75c9585b6884",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-5215",
-            "name": "Val Sumvitg"
+            "id": "CH-5223",
+            "name": "Rheinwald"
           }
         ]
       },
       {
-        "id": "366aa961-6a45-4007-940d-9eb9f37d9172",
+        "id": "a8a3b848-3441-4da6-93b1-535e7bf2d4fc",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-6111",
-            "name": "Bedrettotal"
+            "id": "CH-5233",
+            "name": "Avers"
           }
         ]
       },
       {
-        "id": "6758c064-12c6-4a92-b742-b43c47544286",
+        "id": "edd679fa-3a89-4a2a-9e3c-a974c8fa0159",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6112",
-            "name": "Obere Leventina"
-          }
-        ]
-      },
-      {
-        "id": "cad81eba-34d8-482f-af04-411aab0df103",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6113",
-            "name": "Bleniotal"
-          }
-        ]
-      },
-      {
-        "id": "9f3e6cff-ba19-4d48-99dc-d1c1c609d0c0",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6114",
-            "name": "Obere Maggiatäler"
-          }
-        ]
-      },
-      {
-        "id": "65e9cf75-f433-4063-a821-7896243e5946",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6115",
-            "name": "Untere Leventina"
-          }
-        ]
-      },
-      {
-        "id": "c507694d-0447-427f-b41a-c85462dadd85",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6121",
-            "name": "Untere Maggiatäler"
-          }
-        ]
-      },
-      {
-        "id": "95e82e8a-9fc3-4b72-8a02-c638c51600a5",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6122",
-            "name": "Riviera"
-          }
-        ]
-      },
-      {
-        "id": "b33ab9f9-a1b3-458c-8d89-5b7946f0c688",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6211",
-            "name": "Alto Moesano"
-          }
-        ]
-      },
-      {
-        "id": "17f57881-4e31-473a-902e-a2448d967ceb",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-6212",
-            "name": "Basso Moesano"
-          }
-        ]
-      },
-      {
-        "id": "e66dfecf-94dc-4d24-8af8-c5e0ea1ec7c2",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-7121",
-            "name": "Samnaun"
-          }
-        ]
-      },
-      {
-        "id": "b6ffc91d-b5b6-45f6-96a4-983da2bce557",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-7122",
-            "name": "Östliche Silvretta"
-          }
-        ]
-      },
-      {
-        "id": "4f4646bb-7ffd-46bc-b78d-ea4aaf46e00f",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7123",
@@ -741,11 +455,11 @@
         ]
       },
       {
-        "id": "4a08e12b-d465-4819-ab86-0f42b99929ad",
+        "id": "78581d10-1222-42a1-ac46-99f2705c4481",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-7124",
@@ -754,37 +468,37 @@
         ]
       },
       {
-        "id": "e08b1aaf-78e6-4f11-9c00-e57fc90b92ae",
+        "id": "07c687e9-26f4-47ec-b381-8063fccef768",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-7211",
-            "name": "Bergell"
+            "id": "CH-7125",
+            "name": "Val dal Spöl"
           }
         ]
       },
       {
-        "id": "9808a892-b83c-419f-b55b-18da29bf3243",
+        "id": "52ea609a-8d74-462f-9ffa-541816ca9ed6",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-7222",
-            "name": "Unteres Puschlav"
+            "id": "CH-7126",
+            "name": "Val S-charl"
           }
         ]
       },
       {
-        "id": "728cc19a-a94a-4d4e-bd25-30a49cb15bb4",
+        "id": "7332717b-4fa8-4f40-83a0-f67306defb32",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1114",
@@ -793,24 +507,11 @@
         ]
       },
       {
-        "id": "e240a62e-b40b-47ef-9267-a2cb2d24ac13",
+        "id": "3a4a1687-4f8b-418f-977a-98cb04d621d9",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1222",
-            "name": "Gstaad"
-          }
-        ]
-      },
-      {
-        "id": "13182122-71d5-42ae-a302-ec455e2e37f1",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1223",
@@ -819,24 +520,11 @@
         ]
       },
       {
-        "id": "2591a559-a5a4-4049-b05e-e185d9bb9b4e",
+        "id": "e8b8c4c4-f7e8-4f14-9ebe-059dc1c13c9f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1224",
-            "name": "Lenk"
-          }
-        ]
-      },
-      {
-        "id": "09c2fc4a-7bd2-4f05-b403-53d07c3f4e8c",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1225",
@@ -845,24 +533,11 @@
         ]
       },
       {
-        "id": "c3f01ee0-56b7-4046-857e-1ebebacfb261",
+        "id": "6e6e822c-72b7-473a-9eff-c8c796e4f45b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1226",
-            "name": "Adelboden"
-          }
-        ]
-      },
-      {
-        "id": "4486b713-7907-4f34-894d-6036811e616d",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1227",
@@ -871,24 +546,11 @@
         ]
       },
       {
-        "id": "87707e2e-49c6-4d69-949b-0324e21b1cfa",
+        "id": "24bd5e81-1fd1-4a29-a4b0-90b6bb20ef76",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1231",
-            "name": "Kandersteg"
-          }
-        ]
-      },
-      {
-        "id": "a71c212c-2708-444a-ad2e-9be84f207540",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1232",
@@ -897,24 +559,11 @@
         ]
       },
       {
-        "id": "3b3be426-c0c2-476a-8b90-b4299722e9de",
+        "id": "07fea2ed-4286-4d1e-b9ab-886924848da2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1233",
-            "name": "Lauterbrunnen"
-          }
-        ]
-      },
-      {
-        "id": "863e2c85-f41a-46b0-a5c8-3fef5a38af2f",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1234",
@@ -923,37 +572,11 @@
         ]
       },
       {
-        "id": "2f582a78-2603-46b8-b274-cbfdcee33886",
+        "id": "53409a4d-84c1-4a73-8210-e4d1dfce9ba5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1241",
-            "name": "Brienz - Interlaken"
-          }
-        ]
-      },
-      {
-        "id": "477443ef-7ba7-44f3-8f3a-3db901a8d267",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1242",
-            "name": "Grindelwald"
-          }
-        ]
-      },
-      {
-        "id": "4ec0fa2f-5f74-4ee1-9e7d-b46cbe8955d3",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1243",
@@ -962,24 +585,11 @@
         ]
       },
       {
-        "id": "9ba67b70-7313-4fb9-8347-9ac6e94bc197",
+        "id": "bca83bce-c56e-4145-9fd2-07cf0ba49c79",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-1244",
-            "name": "Hasliberg - Rosenlaui"
-          }
-        ]
-      },
-      {
-        "id": "bdfa5df3-5947-4f5a-928d-0c22a2a5ed59",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1245",
@@ -988,11 +598,11 @@
         ]
       },
       {
-        "id": "d76064ca-ab78-4232-9cec-604cc8cbedc6",
+        "id": "07f14db8-e557-4cbd-85c7-66c53356230e",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1246",
@@ -1001,11 +611,11 @@
         ]
       },
       {
-        "id": "e5813c7a-78dc-4347-a6d0-583c832db168",
+        "id": "6abd166f-beb1-447c-bcb0-a140a60982a3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1247",
@@ -1014,11 +624,11 @@
         ]
       },
       {
-        "id": "392167ff-b50e-40cb-99cc-30e3916830bb",
+        "id": "5f3dc379-969f-4130-a8a0-9ee0dc707fdf",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1312",
@@ -1027,76 +637,11 @@
         ]
       },
       {
-        "id": "9bd604f9-541e-4fe8-8b6a-5b3e85fb0dd8",
+        "id": "349117e5-0ad7-4a07-ab6a-2c47926c96b5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2122",
-            "name": "Engelberg"
-          }
-        ]
-      },
-      {
-        "id": "65f22914-4860-48f5-9650-c2c644cfaee5",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2123",
-            "name": "Melchtal"
-          }
-        ]
-      },
-      {
-        "id": "79e0f22f-b638-47c4-9c19-f6c9aa7beb0b",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2134",
-            "name": "Bisistal"
-          }
-        ]
-      },
-      {
-        "id": "208ed670-c5a4-46b8-bf97-46a73151851c",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2211",
-            "name": "Schächental"
-          }
-        ]
-      },
-      {
-        "id": "140aa74f-08cf-4a6d-ae12-d13c28164582",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-2212",
-            "name": "Uri Rotstock"
-          }
-        ]
-      },
-      {
-        "id": "3fa95a0f-a019-43bf-8c33-4a15f281eed6",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-2221",
@@ -1105,11 +650,11 @@
         ]
       },
       {
-        "id": "5da400a3-3fdd-4333-abbc-d9b59a9c538c",
+        "id": "debfb454-ac9c-4561-817c-e1eee4df4cd9",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-2222",
@@ -1118,11 +663,11 @@
         ]
       },
       {
-        "id": "43e6cff9-8d89-4d79-8eab-940170d084b9",
+        "id": "fc2a11d6-9ca4-40af-a860-16fc8086ee4e",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-2223",
@@ -1131,24 +676,24 @@
         ]
       },
       {
-        "id": "39124cc3-36db-4950-afd9-40feb3ec7c4e",
+        "id": "78551d18-dccb-4488-9bf1-17c2f279bec6",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-3111",
-            "name": "Glarus Nord"
+            "id": "CH-2224",
+            "name": "Südliche Urseren"
           }
         ]
       },
       {
-        "id": "9ed7941e-e6d3-4f2d-a85b-239f6283bb95",
+        "id": "b98e0428-1f95-492f-bd7c-93ffab99bb2e",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3112",
@@ -1157,11 +702,11 @@
         ]
       },
       {
-        "id": "e7f5acd7-91d2-493d-9b89-882544dc28fa",
+        "id": "720d4f26-8f25-4009-95b6-a5902a92a129",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3113",
@@ -1170,24 +715,11 @@
         ]
       },
       {
-        "id": "a68d6e22-3b8a-48f5-a441-aadbd3eec6a3",
+        "id": "9dfe0995-1ef9-41aa-a31d-54a9fa6c5d42",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
-        "regions": [
-          {
-            "id": "CH-3114",
-            "name": "Glarus Mitte"
-          }
-        ]
-      },
-      {
-        "id": "2bbd3644-2cb0-4a16-8801-a2db4b04cefa",
-        "mainValue": "moderate",
-        "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3222",
@@ -1196,11 +728,11 @@
         ]
       },
       {
-        "id": "dfaf7527-4f06-44c3-a0ea-61d880690fa5",
+        "id": "311b7345-6312-4ed7-90ea-06833086d7f4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3223",
@@ -1209,11 +741,11 @@
         ]
       },
       {
-        "id": "d6f8c9f5-34e9-489e-b490-e909e42c5ca6",
+        "id": "fbb39f4b-b7fb-46b1-8e67-c0a1d7e741f4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3224",
@@ -1222,11 +754,11 @@
         ]
       },
       {
-        "id": "1ef07f68-0b10-4ade-9b5d-d54fb00334fa",
+        "id": "ff884b0d-ddaa-47be-8a3e-4ed3f6988326",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3311",
@@ -1235,11 +767,11 @@
         ]
       },
       {
-        "id": "8ca162cb-7b8f-4365-80e1-811ebd5d1700",
+        "id": "32a891cb-47af-4b03-a241-0664deef6cd8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4111",
@@ -1248,11 +780,11 @@
         ]
       },
       {
-        "id": "3169c4a3-ebb6-4186-9645-15ed1715f485",
+        "id": "ec66473f-ebba-472b-96ba-64d9843322bb",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4112",
@@ -1261,11 +793,11 @@
         ]
       },
       {
-        "id": "bb4203b7-8d34-4ef9-af79-4fe1242b366c",
+        "id": "4bdfdd68-404f-4ba7-9ad1-5800a9c47fe2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4113",
@@ -1274,11 +806,11 @@
         ]
       },
       {
-        "id": "88dd68f6-fa41-4ea3-a2a8-4c738be248ee",
+        "id": "3a18e570-56d9-431d-b8ab-3ba94fcb3c37",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4114",
@@ -1287,11 +819,11 @@
         ]
       },
       {
-        "id": "d3c093d2-3336-4f53-8b0d-c51ded7b2691",
+        "id": "7bd91a14-bddf-4ab2-8a01-8063f06acc06",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4115",
@@ -1300,11 +832,11 @@
         ]
       },
       {
-        "id": "33ff0acf-05c5-4215-b659-088f5692d7df",
+        "id": "c5ee1d6a-f5f2-4bec-b744-f4bc3a5e4b73",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4116",
@@ -1313,11 +845,11 @@
         ]
       },
       {
-        "id": "0c765043-b4e3-4512-b5be-7b4a1f8dcaa7",
+        "id": "0e3fc2d7-cc6e-43ab-ae27-b63e1da4bd9b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4121",
@@ -1326,11 +858,11 @@
         ]
       },
       {
-        "id": "682b11b3-f99c-43e6-b1a0-062a407247ee",
+        "id": "7a37ccfe-d7f9-4ea1-beaa-0736833a828d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4122",
@@ -1339,11 +871,11 @@
         ]
       },
       {
-        "id": "ad3a7f09-db94-46cf-8913-1154684d0fbe",
+        "id": "1947e922-84f7-4087-ac9f-8f4199e35d86",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4123",
@@ -1352,11 +884,11 @@
         ]
       },
       {
-        "id": "5bf6ea16-b82b-44a5-973a-db90b2022924",
+        "id": "b422a211-9ad0-405d-9ab0-d93ea93d6c1c",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4124",
@@ -1365,11 +897,11 @@
         ]
       },
       {
-        "id": "8862f53e-87e8-4f7a-a97f-051e993b0c4a",
+        "id": "5aa9e178-374f-4b9e-9a86-adea345079e8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4125",
@@ -1378,11 +910,11 @@
         ]
       },
       {
-        "id": "2dca88f5-4bf3-4ea6-990f-4e68be1ff3ac",
+        "id": "5457404d-94d9-4d57-85c2-8ef8c181f7b5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4211",
@@ -1391,11 +923,11 @@
         ]
       },
       {
-        "id": "bb16f106-ddfd-4483-afa4-241b44234216",
+        "id": "5fd0ab0c-bae3-43f4-91f6-baef771becd3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4212",
@@ -1404,11 +936,11 @@
         ]
       },
       {
-        "id": "d3e9ce8f-d74e-4aa0-8d4b-0b33b71dff2a",
+        "id": "ab5c66bf-d34f-4653-bfeb-076cd8aa3721",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4213",
@@ -1417,11 +949,11 @@
         ]
       },
       {
-        "id": "13b1d3a0-f0ce-4cab-af5c-462456d98cc9",
+        "id": "f6825425-10c4-4500-a94d-6fe1f0e0efb0",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4214",
@@ -1430,11 +962,11 @@
         ]
       },
       {
-        "id": "0f12b903-f57d-4971-b619-d9d140da3881",
+        "id": "145cb5d4-b610-47de-b03c-e1d8aae7c891",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4215",
@@ -1443,11 +975,11 @@
         ]
       },
       {
-        "id": "3a15d630-8a77-45c3-9b4f-1ccefb44abdb",
+        "id": "3fd59cee-3814-4451-aacb-4f54af9152b2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4221",
@@ -1456,11 +988,11 @@
         ]
       },
       {
-        "id": "ab396b8a-2bca-404d-a8aa-3d860062a3b7",
+        "id": "9d85ef62-e29d-441f-ba1c-a236878c831a",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4222",
@@ -1469,11 +1001,11 @@
         ]
       },
       {
-        "id": "3258f653-41cb-4844-b79b-f13fb3f8c6da",
+        "id": "e2f96521-c70e-4bf3-8347-81901cfc05f8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4223",
@@ -1482,11 +1014,11 @@
         ]
       },
       {
-        "id": "e7894ab0-6858-4f93-8269-fcc1eb101187",
+        "id": "d4c95492-146a-44a4-8650-1a9f41c12a4f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4224",
@@ -1495,11 +1027,11 @@
         ]
       },
       {
-        "id": "f1d748b1-e22c-446e-93df-6331e61b916e",
+        "id": "627868a4-090f-4fd1-bb40-213251e0c646",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4225",
@@ -1508,11 +1040,37 @@
         ]
       },
       {
-        "id": "90c336d4-832e-4934-b548-372dd403baf9",
+        "id": "b75bb72d-37c1-4a5c-a6f2-0b533257bc70",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-4231",
+            "name": "Nördliches Simplon Gebiet"
+          }
+        ]
+      },
+      {
+        "id": "93b70a7d-5ede-4fb4-afb4-f310e4fe1d16",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-4232",
+            "name": "Südliches Simplon Gebiet"
+          }
+        ]
+      },
+      {
+        "id": "4e6d9aae-1eb6-4670-9d0d-7c5b87e17639",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4241",
@@ -1521,11 +1079,24 @@
         ]
       },
       {
-        "id": "41a751b4-7eee-4d17-af0f-3075971949d4",
+        "id": "21b65b09-8664-48a5-8d64-54c8943b6847",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-4242",
+            "name": "Binntal"
+          }
+        ]
+      },
+      {
+        "id": "bc7c19e9-45ca-49d3-a6f6-cf7aa6231e6c",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-4243",
@@ -1534,11 +1105,24 @@
         ]
       },
       {
-        "id": "d62ea513-5460-4d49-8c03-52d20891bc7f",
+        "id": "200c45ab-936a-49a9-b269-a0087ec9f725",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-4244",
+            "name": "Südliches Obergoms"
+          }
+        ]
+      },
+      {
+        "id": "169d579b-1f6f-46b1-b891-e142ce7ec3cc",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5111",
@@ -1547,11 +1131,11 @@
         ]
       },
       {
-        "id": "2565ad14-a03a-432f-ac02-9164f28b1e2f",
+        "id": "c2ef4d64-98be-4ea6-b0bf-ae5f232fea54",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5112",
@@ -1560,11 +1144,24 @@
         ]
       },
       {
-        "id": "a2e9b840-8437-414d-94e9-fb0b93183ac3",
+        "id": "38cf4098-7205-4244-9ef4-933e0128f063",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-5113",
+            "name": "Westliche Silvretta"
+          }
+        ]
+      },
+      {
+        "id": "6903c60d-d546-41d3-81ad-b2a2d34174a1",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5121",
@@ -1573,11 +1170,11 @@
         ]
       },
       {
-        "id": "3114ba34-ebff-4dcc-b140-a64a6122ee43",
+        "id": "d4b921d6-7626-48b2-bd25-0523d7a419f8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5124",
@@ -1586,11 +1183,11 @@
         ]
       },
       {
-        "id": "d7720efe-db83-4a90-9041-6fb20e8a4611",
+        "id": "b020fa63-9a3d-489f-98c0-26829f5d7d60",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-5211",
@@ -1599,24 +1196,219 @@
         ]
       },
       {
-        "id": "1cf3a277-6811-4f5d-aff3-971ee8e2f665",
+        "id": "cc4a6b5a-8461-48a4-a3ae-a3c69b452a5d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-1111",
-            "name": "Waadtländer Voralpen"
+            "id": "CH-5212",
+            "name": "Südliches Tavetsch"
           }
         ]
       },
       {
-        "id": "6e6050ef-b190-4986-bd51-74bfb77a0a7b",
+        "id": "78519780-66eb-4088-89d4-5517c75a4bb5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-5215",
+            "name": "Val Sumvitg"
+          }
+        ]
+      },
+      {
+        "id": "2051500a-9eb9-4be3-bc36-babdb67d16c9",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6111",
+            "name": "Bedrettotal"
+          }
+        ]
+      },
+      {
+        "id": "8fe10dba-3d71-4fac-a237-8fecabacf6bd",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6112",
+            "name": "Obere Leventina"
+          }
+        ]
+      },
+      {
+        "id": "e6e0f2b0-1ebd-4372-aafa-dcb4c855587f",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6113",
+            "name": "Bleniotal"
+          }
+        ]
+      },
+      {
+        "id": "c1affbc0-9ff1-4b2c-a987-39a1fcffc553",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6114",
+            "name": "Obere Maggiatäler"
+          }
+        ]
+      },
+      {
+        "id": "f29b96d0-6e39-4458-817d-76318ab5d739",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6115",
+            "name": "Untere Leventina"
+          }
+        ]
+      },
+      {
+        "id": "4ff01bad-4ab4-4b2e-8419-ac47695c0bd9",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6121",
+            "name": "Untere Maggiatäler"
+          }
+        ]
+      },
+      {
+        "id": "e343a3b3-7901-4ecf-836d-7a247bf553c9",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6122",
+            "name": "Riviera"
+          }
+        ]
+      },
+      {
+        "id": "c03e7fb7-072a-4b05-97c7-f92ce8dc30ee",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6211",
+            "name": "Alto Moesano"
+          }
+        ]
+      },
+      {
+        "id": "7ece7051-0652-4cdb-b8ca-b430c5f5fcde",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-6212",
+            "name": "Basso Moesano"
+          }
+        ]
+      },
+      {
+        "id": "45f71061-cc37-4914-a48a-694d4674f1f4",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-7121",
+            "name": "Samnaun"
+          }
+        ]
+      },
+      {
+        "id": "1a998e45-d329-4eca-bbc7-79873944e7cd",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-7122",
+            "name": "Östliche Silvretta"
+          }
+        ]
+      },
+      {
+        "id": "6832cc93-b7f5-4215-a0b1-d48f693f0fee",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-7211",
+            "name": "Bergell"
+          }
+        ]
+      },
+      {
+        "id": "db691045-16a2-40f8-a79e-3faa38fa1530",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-7221",
+            "name": "Oberes Puschlav"
+          }
+        ]
+      },
+      {
+        "id": "25c6e24c-a270-40df-a22f-f5ce8ee2da7b",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-7222",
+            "name": "Unteres Puschlav"
+          }
+        ]
+      },
+      {
+        "id": "124e0ee7-4bd6-4485-929d-8c4de2104791",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1112",
@@ -1625,11 +1417,11 @@
         ]
       },
       {
-        "id": "6d1f3f90-889e-4f15-9039-fedacd49d902",
+        "id": "b9c5a829-5b54-4e80-a583-53739681da89",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1113",
@@ -1638,50 +1430,50 @@
         ]
       },
       {
-        "id": "1597b435-f4a1-4cc7-a307-0ded4ae9a04a",
+        "id": "4380f02d-2c1f-4cd8-b792-b66bed152dc7",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-1121",
-            "name": "Jaun"
+            "id": "CH-1222",
+            "name": "Gstaad"
           }
         ]
       },
       {
-        "id": "a9c2e87c-a5a8-4f5f-b54e-52ea31f1dba2",
+        "id": "43404f55-b635-4855-9d26-db098fda0df6",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-1213",
-            "name": "Hohgant"
+            "id": "CH-1224",
+            "name": "Lenk"
           }
         ]
       },
       {
-        "id": "179bd20e-d050-4637-8c00-3a4713c82b71",
+        "id": "0cde4a8b-a7e4-40e5-903f-1796d47cd276",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-1221",
-            "name": "Niedersimmental"
+            "id": "CH-1226",
+            "name": "Adelboden"
           }
         ]
       },
       {
-        "id": "0f50f2f7-ce6b-4907-88a5-c61c14dfb8d3",
+        "id": "9152836f-6cbc-47b2-b064-f4e31b46d061",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1228",
@@ -1690,11 +1482,76 @@
         ]
       },
       {
-        "id": "72f2cb14-bcba-4524-8a8b-49684e78cdc9",
+        "id": "7285ff51-f2f3-49af-8be5-3855e9b6d83e",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1231",
+            "name": "Kandersteg"
+          }
+        ]
+      },
+      {
+        "id": "c2aaf6b7-472d-48c8-927b-4841b0c081de",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1233",
+            "name": "Lauterbrunnen"
+          }
+        ]
+      },
+      {
+        "id": "f2c4120a-546e-44d4-9cdd-872b0f0609e5",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1241",
+            "name": "Brienz - Interlaken"
+          }
+        ]
+      },
+      {
+        "id": "c6352acb-2067-47ba-a2d9-90d79de4cd10",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1242",
+            "name": "Grindelwald"
+          }
+        ]
+      },
+      {
+        "id": "e5c6910c-5d16-4c05-99ae-d4d9cbff5966",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1244",
+            "name": "Hasliberg - Rosenlaui"
+          }
+        ]
+      },
+      {
+        "id": "c2eeeeaa-50db-43d1-ba7a-afa1f028e57f",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1311",
@@ -1703,76 +1560,115 @@
         ]
       },
       {
-        "id": "21f1e9b0-af08-453a-8fbd-8dd8108c5e1c",
+        "id": "d8b3437d-c2af-47dd-8f11-22ce229c18f2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-2111",
-            "name": "Pilatus"
+            "id": "CH-2122",
+            "name": "Engelberg"
           }
         ]
       },
       {
-        "id": "67cc67e0-086a-4691-8122-9bcce07f08d5",
+        "id": "13e35458-4661-4245-8338-f969030b6781",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-2121",
-            "name": "Glaubenberg"
+            "id": "CH-2123",
+            "name": "Melchtal"
           }
         ]
       },
       {
-        "id": "b9f1444f-4679-4e09-b027-550e1f5744fc",
+        "id": "c9807244-2247-4f18-bbf9-d9cbbbd7790c",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-2124",
-            "name": "Gersau"
+            "id": "CH-2134",
+            "name": "Bisistal"
           }
         ]
       },
       {
-        "id": "81cad79a-7ac5-4e09-bf77-d4b15ea7a035",
+        "id": "b65e9764-594a-480d-a20c-11d426a302d5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-2132",
-            "name": "Ybrig"
+            "id": "CH-2211",
+            "name": "Schächental"
           }
         ]
       },
       {
-        "id": "747f6339-f072-470f-983a-39e088083a54",
+        "id": "218947b6-9157-4450-9981-99a15bd44b6a",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
-            "id": "CH-2133",
-            "name": "Stoos"
+            "id": "CH-2212",
+            "name": "Uri Rotstock"
           }
         ]
       },
       {
-        "id": "5482b9da-815b-4528-8915-45a08e9c37b9",
+        "id": "d4d3bf46-9fab-4ab0-9342-cbe14dfba051",
+        "mainValue": "moderate",
+        "level": 2,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-3114",
+            "name": "Glarus Mitte"
+          }
+        ]
+      },
+      {
+        "id": "42e7711f-7d72-41a4-9b64-c98cad733040",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1111",
+            "name": "Waadtländer Voralpen"
+          }
+        ]
+      },
+      {
+        "id": "c717451a-70a2-4f77-96ba-b619133cca88",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1121",
+            "name": "Jaun"
+          }
+        ]
+      },
+      {
+        "id": "1a2bcd4d-6f7a-4119-8248-d1770ff07800",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1122",
@@ -1781,11 +1677,11 @@
         ]
       },
       {
-        "id": "919b3c1e-17d3-4ab4-afb5-f00784f7c1af",
+        "id": "5acdd24c-62f7-4284-afe8-6a76f74844f1",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1211",
@@ -1794,11 +1690,11 @@
         ]
       },
       {
-        "id": "953cad09-37b7-48e6-ad8f-b3f14a3df84d",
+        "id": "c18d89b8-4396-4380-a60e-e9e01557e8e7",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-1212",
@@ -1807,11 +1703,50 @@
         ]
       },
       {
-        "id": "63e91e74-d8b7-4611-9f49-83c5184a3db4",
+        "id": "7118d7a9-dfed-40d1-be8c-2d7749608eb3",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1213",
+            "name": "Hohgant"
+          }
+        ]
+      },
+      {
+        "id": "9eb666eb-86df-4d81-be40-2f34e63554f4",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-1221",
+            "name": "Niedersimmental"
+          }
+        ]
+      },
+      {
+        "id": "3eba4cd6-6fc0-4154-8172-8fddce873e53",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-2111",
+            "name": "Pilatus"
+          }
+        ]
+      },
+      {
+        "id": "a282b2a4-198c-49c8-9da1-9cc71b2de604",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-2112",
@@ -1820,11 +1755,37 @@
         ]
       },
       {
-        "id": "ea094f8f-a914-40bf-8eaa-ef13eed35e44",
+        "id": "32d6ad65-b43d-47b6-af5e-066f291d4042",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-2121",
+            "name": "Glaubenberg"
+          }
+        ]
+      },
+      {
+        "id": "f933137c-caf6-40f6-b4e7-ce999d75da40",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-2124",
+            "name": "Gersau"
+          }
+        ]
+      },
+      {
+        "id": "84c9c61c-85e7-44cb-9514-f1eb23e5feea",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-2131",
@@ -1833,11 +1794,50 @@
         ]
       },
       {
-        "id": "91733034-5a1a-4487-98b7-52d50446a4c9",
+        "id": "17afc014-c3c0-4fe1-a46c-a5ce394d699b",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-2132",
+            "name": "Ybrig"
+          }
+        ]
+      },
+      {
+        "id": "387b3635-1f4a-4809-8c90-7706a1e229ad",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-2133",
+            "name": "Stoos"
+          }
+        ]
+      },
+      {
+        "id": "58eac1aa-2433-4b90-9ffd-3f2ffa408d7a",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
+        "regions": [
+          {
+            "id": "CH-3111",
+            "name": "Glarus Nord"
+          }
+        ]
+      },
+      {
+        "id": "399b71a5-003e-482f-91d5-cdb994ce5e52",
+        "mainValue": "low",
+        "level": 1,
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3211",
@@ -1846,11 +1846,11 @@
         ]
       },
       {
-        "id": "4301fd61-6e64-46c9-8b0b-30ef0560de88",
+        "id": "1fb4d512-579b-4624-87e4-a5ef44a6a0a6",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-3221",
@@ -1859,11 +1859,11 @@
         ]
       },
       {
-        "id": "987e7a08-0b40-4bac-8ee6-49ed1add4eea",
+        "id": "275f8c80-a0d5-4c90-ae8d-746b508998a5",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-6131",
@@ -1872,11 +1872,11 @@
         ]
       },
       {
-        "id": "3a5a5755-a1b3-42d1-9982-a957887319c5",
+        "id": "e4bd5aa1-66c9-414f-9e2a-9a5283b476b5",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-6132",
@@ -1885,11 +1885,11 @@
         ]
       },
       {
-        "id": "10171123-71cc-4bb3-8d75-4ef1fd0f615e",
+        "id": "68a51a63-8a44-4236-ad7f-ac2f4a34a4b9",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8111",
@@ -1898,11 +1898,11 @@
         ]
       },
       {
-        "id": "0b34b0b6-65ea-4e83-b569-16f56410d20c",
+        "id": "cf0b4ae1-11a8-48c8-82ed-71cc07e708e7",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8112",
@@ -1911,11 +1911,11 @@
         ]
       },
       {
-        "id": "bbe936b7-c5d4-43dc-a14f-7c893b0fa409",
+        "id": "e2094d39-8613-4c3e-9408-a430fa81bc94",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8113",
@@ -1924,11 +1924,11 @@
         ]
       },
       {
-        "id": "43b8c444-22dc-44da-920a-61fa670a9ee1",
+        "id": "c8994862-772d-467f-ae5f-616c0ae0bca2",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8114",
@@ -1937,11 +1937,11 @@
         ]
       },
       {
-        "id": "2378d42d-5efc-4c99-9b26-2e19568011f9",
+        "id": "2398ad97-732a-438e-be87-e0ffe8f805f4",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8211",
@@ -1950,11 +1950,11 @@
         ]
       },
       {
-        "id": "fc8ac9e0-42c2-4a58-899e-b130a4cc6848",
+        "id": "c2d7a4b8-f625-4a66-96c8-f7914307b3d2",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8212",
@@ -1963,11 +1963,11 @@
         ]
       },
       {
-        "id": "15430019-85fe-458f-b5d1-a5215b094b6e",
+        "id": "078fbd2b-0f49-4463-9297-6fcb1c838e94",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T07:00:00Z",
-        "validUntil": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-29T16:00:00Z",
+        "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
             "id": "CH-8213",
