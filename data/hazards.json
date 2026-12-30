@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T18:58:11.624Z",
+  "generatedAt": "2026-12-30T14:48:55.547Z",
   "fire": {
     "status": "ok",
     "source": "BAFU und Kantone",
@@ -221,10 +221,10 @@
     "sourceUrl": "https://www.slf.ch/de/lawinenbulletin-und-schneesituation/",
     "bulletins": [
       {
-        "id": "f44649b2-de99-4b44-8a24-ac51f78933a5",
+        "id": "693c77f2-d398-4c55-acdf-bc7c7d02431c",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -234,10 +234,10 @@
         ]
       },
       {
-        "id": "f4379fab-11d8-4351-998f-e4255e5e3401",
+        "id": "8eb697a5-c36e-40fe-88c7-9d529eef3cf8",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -247,10 +247,10 @@
         ]
       },
       {
-        "id": "aacef687-7d2a-4f78-86eb-f074c590fa20",
+        "id": "68382ccc-45b5-4c01-bb21-ffb8a437225a",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -260,10 +260,10 @@
         ]
       },
       {
-        "id": "7d60e7af-5866-4719-9f5f-8c86b9e194b6",
+        "id": "dcd635f3-45ce-4a3f-afe4-1efec4faf797",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -273,10 +273,10 @@
         ]
       },
       {
-        "id": "d49fd051-e7ba-488b-b446-49523abcc9c0",
+        "id": "9a131a32-c797-4cc4-bb1f-88835885e2be",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -286,10 +286,10 @@
         ]
       },
       {
-        "id": "b06a26a6-8cb0-46a1-9623-37f618ef3f9d",
+        "id": "6b73e9e3-60f8-420b-9111-487617c45ed1",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -299,10 +299,10 @@
         ]
       },
       {
-        "id": "bfff5675-7a80-4c01-a2ea-1bc4e32ab80e",
+        "id": "2a228f08-055e-4343-88d9-956ec7025edd",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -312,10 +312,10 @@
         ]
       },
       {
-        "id": "b1a14f2c-2abc-453a-8952-986b0f5d748b",
+        "id": "24913f9a-0582-4896-b7c7-9e91ec03feb0",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -325,10 +325,10 @@
         ]
       },
       {
-        "id": "6d293a2e-732c-46a1-a06f-d3c0da377e15",
+        "id": "2898db16-790c-4e05-9b26-8857e23fa9ef",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -338,10 +338,10 @@
         ]
       },
       {
-        "id": "c028a1d7-def7-4c3b-9fc2-d0f37053f515",
+        "id": "a7909f55-14e0-42da-86d6-844d3adb0499",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -351,10 +351,10 @@
         ]
       },
       {
-        "id": "e59f295f-0e75-4f57-a343-2e254ea86a18",
+        "id": "b7f664ab-8394-4f86-a3e7-7874bc2d5e2d",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -364,10 +364,10 @@
         ]
       },
       {
-        "id": "8ce537bd-7e21-4774-b2e6-47b3b5e86700",
+        "id": "13cb4877-f38a-4868-a807-035989b69577",
         "mainValue": "considerable",
         "level": 3,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -377,10 +377,10 @@
         ]
       },
       {
-        "id": "2eec4857-3471-43b9-95c5-99d12417dfb6",
+        "id": "22e63d72-4813-47f4-8aed-3a60771688b8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -390,10 +390,10 @@
         ]
       },
       {
-        "id": "aeef797d-f302-49e4-b617-bcf00f4c772f",
+        "id": "d02985c8-a2e9-4a50-ae84-e13ba80eaf5f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -403,10 +403,10 @@
         ]
       },
       {
-        "id": "3ba6eb70-7098-4dbb-98ba-6cecfcef0822",
+        "id": "a86d7ced-cbb8-4337-94c4-970225202c94",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -416,10 +416,10 @@
         ]
       },
       {
-        "id": "ef9302d7-bd63-40bc-94be-75c9585b6884",
+        "id": "c130726f-8dce-43cd-a495-bdcc9529e38b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -429,10 +429,10 @@
         ]
       },
       {
-        "id": "a8a3b848-3441-4da6-93b1-535e7bf2d4fc",
+        "id": "3878831a-ba7d-4a6f-87fd-036a0fb91f4b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -442,10 +442,10 @@
         ]
       },
       {
-        "id": "edd679fa-3a89-4a2a-9e3c-a974c8fa0159",
+        "id": "42593cad-9d0b-484f-ac52-903f36d0a986",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -455,10 +455,10 @@
         ]
       },
       {
-        "id": "78581d10-1222-42a1-ac46-99f2705c4481",
+        "id": "1d9a3999-2006-4df0-a834-9a9ce26d9f4f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -468,10 +468,10 @@
         ]
       },
       {
-        "id": "07c687e9-26f4-47ec-b381-8063fccef768",
+        "id": "506b3a2b-7b28-466a-8d18-8151dd90ab2f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -481,10 +481,10 @@
         ]
       },
       {
-        "id": "52ea609a-8d74-462f-9ffa-541816ca9ed6",
+        "id": "a3c25d7c-6d39-49b4-a3ee-2cbc56573e0e",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -494,10 +494,10 @@
         ]
       },
       {
-        "id": "7332717b-4fa8-4f40-83a0-f67306defb32",
+        "id": "49a52f13-56e9-4ccd-91fe-8baf43660333",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -507,10 +507,10 @@
         ]
       },
       {
-        "id": "3a4a1687-4f8b-418f-977a-98cb04d621d9",
+        "id": "a5ba4814-4086-4ff3-9386-ed3baa5b4326",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -520,10 +520,10 @@
         ]
       },
       {
-        "id": "e8b8c4c4-f7e8-4f14-9ebe-059dc1c13c9f",
+        "id": "c7c75b9d-e21e-4b77-9337-46330e68b6ac",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -533,10 +533,10 @@
         ]
       },
       {
-        "id": "6e6e822c-72b7-473a-9eff-c8c796e4f45b",
+        "id": "6226e607-1b2a-46ac-a3ef-965eaf5c2866",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -546,10 +546,10 @@
         ]
       },
       {
-        "id": "24bd5e81-1fd1-4a29-a4b0-90b6bb20ef76",
+        "id": "ad82dba6-9400-4447-9205-bf12a13c9bd8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -559,10 +559,10 @@
         ]
       },
       {
-        "id": "07fea2ed-4286-4d1e-b9ab-886924848da2",
+        "id": "9c1c75ce-eb54-4189-8cfd-53bfa9bff556",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -572,10 +572,10 @@
         ]
       },
       {
-        "id": "53409a4d-84c1-4a73-8210-e4d1dfce9ba5",
+        "id": "31a53f23-d1a5-479e-95f2-8a5052c02cd3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -585,10 +585,10 @@
         ]
       },
       {
-        "id": "bca83bce-c56e-4145-9fd2-07cf0ba49c79",
+        "id": "45d6d52b-a613-4738-9871-e89cb41ba19f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -598,10 +598,10 @@
         ]
       },
       {
-        "id": "07f14db8-e557-4cbd-85c7-66c53356230e",
+        "id": "6cf55586-7ca2-4296-b430-29b1d9fe8bdf",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -611,10 +611,10 @@
         ]
       },
       {
-        "id": "6abd166f-beb1-447c-bcb0-a140a60982a3",
+        "id": "930f5c5f-66fe-41bd-951e-2018e5743182",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -624,10 +624,10 @@
         ]
       },
       {
-        "id": "5f3dc379-969f-4130-a8a0-9ee0dc707fdf",
+        "id": "86b53d60-9e26-4741-884b-8edec81681aa",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -637,10 +637,10 @@
         ]
       },
       {
-        "id": "349117e5-0ad7-4a07-ab6a-2c47926c96b5",
+        "id": "d4fdf0dc-f4c0-4cb4-827e-9f6cdc7c2fcc",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -650,10 +650,10 @@
         ]
       },
       {
-        "id": "debfb454-ac9c-4561-817c-e1eee4df4cd9",
+        "id": "3e1e0893-325b-4c3d-a40e-dbc0ead1eda5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -663,10 +663,10 @@
         ]
       },
       {
-        "id": "fc2a11d6-9ca4-40af-a860-16fc8086ee4e",
+        "id": "74633465-9879-4b88-a34a-b0f4ed0c37df",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -676,10 +676,10 @@
         ]
       },
       {
-        "id": "78551d18-dccb-4488-9bf1-17c2f279bec6",
+        "id": "5c3603dd-7d4d-4f13-889c-a841fa4cd135",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -689,10 +689,10 @@
         ]
       },
       {
-        "id": "b98e0428-1f95-492f-bd7c-93ffab99bb2e",
+        "id": "42845852-76db-4ac8-87ef-a5c32f52745d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -702,10 +702,10 @@
         ]
       },
       {
-        "id": "720d4f26-8f25-4009-95b6-a5902a92a129",
+        "id": "29706281-8f7c-46a6-aeea-22142c148f13",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -715,10 +715,10 @@
         ]
       },
       {
-        "id": "9dfe0995-1ef9-41aa-a31d-54a9fa6c5d42",
+        "id": "52e599e6-ea25-4a9e-a419-752002b0efe2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -728,10 +728,10 @@
         ]
       },
       {
-        "id": "311b7345-6312-4ed7-90ea-06833086d7f4",
+        "id": "bf6420d9-9abd-47a2-b244-df0ba5b38278",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -741,10 +741,10 @@
         ]
       },
       {
-        "id": "fbb39f4b-b7fb-46b1-8e67-c0a1d7e741f4",
+        "id": "bf0e7179-c6f4-4073-9b7a-7f06ea928731",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -754,10 +754,10 @@
         ]
       },
       {
-        "id": "ff884b0d-ddaa-47be-8a3e-4ed3f6988326",
+        "id": "93ecd06e-f04f-4dcb-933c-00eb3531a5f3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -767,10 +767,10 @@
         ]
       },
       {
-        "id": "32a891cb-47af-4b03-a241-0664deef6cd8",
+        "id": "5214a5df-cac4-448f-9c0a-ded7559bf640",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -780,10 +780,10 @@
         ]
       },
       {
-        "id": "ec66473f-ebba-472b-96ba-64d9843322bb",
+        "id": "4a2b1fb1-4ed1-4a4a-96a6-f2a7a9184aa8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -793,10 +793,10 @@
         ]
       },
       {
-        "id": "4bdfdd68-404f-4ba7-9ad1-5800a9c47fe2",
+        "id": "b0548345-c104-4203-87ab-16b86cc76512",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -806,10 +806,10 @@
         ]
       },
       {
-        "id": "3a18e570-56d9-431d-b8ab-3ba94fcb3c37",
+        "id": "3866858e-4217-45b4-b072-2edcaf365c3b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -819,10 +819,10 @@
         ]
       },
       {
-        "id": "7bd91a14-bddf-4ab2-8a01-8063f06acc06",
+        "id": "032fd859-a2e2-4d78-8529-9ea5f725aa08",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -832,10 +832,10 @@
         ]
       },
       {
-        "id": "c5ee1d6a-f5f2-4bec-b744-f4bc3a5e4b73",
+        "id": "eea253a6-5a14-4e5e-a729-887d132302e1",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -845,10 +845,10 @@
         ]
       },
       {
-        "id": "0e3fc2d7-cc6e-43ab-ae27-b63e1da4bd9b",
+        "id": "06c4852c-e917-4d2e-999a-3ea6a1b4816d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -858,10 +858,10 @@
         ]
       },
       {
-        "id": "7a37ccfe-d7f9-4ea1-beaa-0736833a828d",
+        "id": "695f00a5-c596-488b-a2eb-1976098e8ffd",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -871,10 +871,10 @@
         ]
       },
       {
-        "id": "1947e922-84f7-4087-ac9f-8f4199e35d86",
+        "id": "d8738511-fe96-4f33-b54a-b5b7d914e8df",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -884,10 +884,10 @@
         ]
       },
       {
-        "id": "b422a211-9ad0-405d-9ab0-d93ea93d6c1c",
+        "id": "e64cc38d-3380-4cc8-ae09-c41516d981b1",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -897,10 +897,10 @@
         ]
       },
       {
-        "id": "5aa9e178-374f-4b9e-9a86-adea345079e8",
+        "id": "5d93c85a-754f-4b7f-980c-9ee0f61b5bce",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -910,10 +910,10 @@
         ]
       },
       {
-        "id": "5457404d-94d9-4d57-85c2-8ef8c181f7b5",
+        "id": "16b56e2f-cf52-405c-99d2-0634c4bf9f22",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -923,10 +923,10 @@
         ]
       },
       {
-        "id": "5fd0ab0c-bae3-43f4-91f6-baef771becd3",
+        "id": "16a67288-b9c5-44c8-af11-1d1fa25391fa",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -936,10 +936,10 @@
         ]
       },
       {
-        "id": "ab5c66bf-d34f-4653-bfeb-076cd8aa3721",
+        "id": "4fe69fd3-53b7-4084-a79c-2290ec14ed42",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -949,10 +949,10 @@
         ]
       },
       {
-        "id": "f6825425-10c4-4500-a94d-6fe1f0e0efb0",
+        "id": "6e76c85a-ca11-44d1-9ec7-b69f8ad885da",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -962,10 +962,10 @@
         ]
       },
       {
-        "id": "145cb5d4-b610-47de-b03c-e1d8aae7c891",
+        "id": "e693cb93-3d82-4bd8-8b29-c4af5bc6b7a4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -975,10 +975,10 @@
         ]
       },
       {
-        "id": "3fd59cee-3814-4451-aacb-4f54af9152b2",
+        "id": "69886813-cf98-484b-a0ff-b3f4c9fd721c",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -988,10 +988,10 @@
         ]
       },
       {
-        "id": "9d85ef62-e29d-441f-ba1c-a236878c831a",
+        "id": "4c0b82a8-c5d7-45fb-9672-d9e03c6adb5f",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1001,10 +1001,10 @@
         ]
       },
       {
-        "id": "e2f96521-c70e-4bf3-8347-81901cfc05f8",
+        "id": "6a609279-125e-490e-9781-ec9e13d64c8a",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1014,10 +1014,10 @@
         ]
       },
       {
-        "id": "d4c95492-146a-44a4-8650-1a9f41c12a4f",
+        "id": "05e4452e-1651-490e-94d7-bf508ef1c8a2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1027,10 +1027,10 @@
         ]
       },
       {
-        "id": "627868a4-090f-4fd1-bb40-213251e0c646",
+        "id": "90adc75f-e02a-405e-8605-6a656262ec54",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1040,10 +1040,10 @@
         ]
       },
       {
-        "id": "b75bb72d-37c1-4a5c-a6f2-0b533257bc70",
+        "id": "bedbb129-4a39-47af-9cd7-db6f241aadf2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1053,10 +1053,10 @@
         ]
       },
       {
-        "id": "93b70a7d-5ede-4fb4-afb4-f310e4fe1d16",
+        "id": "17df5c76-8eb2-4a88-a8c9-0b4144dfc790",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1066,10 +1066,10 @@
         ]
       },
       {
-        "id": "4e6d9aae-1eb6-4670-9d0d-7c5b87e17639",
+        "id": "ef8a2d9f-4210-4271-bfb3-bde9ca1876a4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1079,10 +1079,10 @@
         ]
       },
       {
-        "id": "21b65b09-8664-48a5-8d64-54c8943b6847",
+        "id": "e7812dea-1b82-45f9-80c4-ddccc6a44d4b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1092,10 +1092,10 @@
         ]
       },
       {
-        "id": "bc7c19e9-45ca-49d3-a6f6-cf7aa6231e6c",
+        "id": "0edceb31-fa6f-41c8-9685-5cce56acca2b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1105,10 +1105,10 @@
         ]
       },
       {
-        "id": "200c45ab-936a-49a9-b269-a0087ec9f725",
+        "id": "13a4db5d-741d-4ea6-a5f0-621b5815a3b8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1118,10 +1118,10 @@
         ]
       },
       {
-        "id": "169d579b-1f6f-46b1-b891-e142ce7ec3cc",
+        "id": "63186103-ac6e-4fcd-9215-859250269246",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1131,10 +1131,10 @@
         ]
       },
       {
-        "id": "c2ef4d64-98be-4ea6-b0bf-ae5f232fea54",
+        "id": "c763151a-dd47-40d4-9faa-76b6f08ddb3c",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1144,10 +1144,10 @@
         ]
       },
       {
-        "id": "38cf4098-7205-4244-9ef4-933e0128f063",
+        "id": "27890671-b5c6-441d-ad85-d3541e2f4b28",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1157,10 +1157,10 @@
         ]
       },
       {
-        "id": "6903c60d-d546-41d3-81ad-b2a2d34174a1",
+        "id": "b0546b77-fa6b-4adf-b257-d8f8c31ef340",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1170,10 +1170,10 @@
         ]
       },
       {
-        "id": "d4b921d6-7626-48b2-bd25-0523d7a419f8",
+        "id": "76904474-04b7-44e8-bb12-9413fec581ca",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1183,10 +1183,10 @@
         ]
       },
       {
-        "id": "b020fa63-9a3d-489f-98c0-26829f5d7d60",
+        "id": "071eb03c-2bde-4f47-8de4-8df6bde58ad7",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1196,10 +1196,10 @@
         ]
       },
       {
-        "id": "cc4a6b5a-8461-48a4-a3ae-a3c69b452a5d",
+        "id": "fb24a6b5-7d10-43e7-aee0-57b3c0b446e4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1209,10 +1209,10 @@
         ]
       },
       {
-        "id": "78519780-66eb-4088-89d4-5517c75a4bb5",
+        "id": "2812f48b-347c-4374-95e5-ab9df08ea912",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1222,10 +1222,10 @@
         ]
       },
       {
-        "id": "2051500a-9eb9-4be3-bc36-babdb67d16c9",
+        "id": "92cd13b6-b2db-416c-a6fd-a9a9cbc3b2ec",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1235,10 +1235,10 @@
         ]
       },
       {
-        "id": "8fe10dba-3d71-4fac-a237-8fecabacf6bd",
+        "id": "13fe5ee4-542c-4add-83de-ab0eab934748",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1248,10 +1248,10 @@
         ]
       },
       {
-        "id": "e6e0f2b0-1ebd-4372-aafa-dcb4c855587f",
+        "id": "c17c04e3-e232-455e-859b-d9a87ba46872",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1261,10 +1261,10 @@
         ]
       },
       {
-        "id": "c1affbc0-9ff1-4b2c-a987-39a1fcffc553",
+        "id": "0ecabc5f-2a69-4f99-b4d1-de38f56ef9e2",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1274,10 +1274,10 @@
         ]
       },
       {
-        "id": "f29b96d0-6e39-4458-817d-76318ab5d739",
+        "id": "393391f9-c57d-4420-b133-0cfa60bf4b21",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1287,10 +1287,10 @@
         ]
       },
       {
-        "id": "4ff01bad-4ab4-4b2e-8419-ac47695c0bd9",
+        "id": "ccfc563e-6c5f-4d7f-b8e4-12bcf1b10c3b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1300,10 +1300,10 @@
         ]
       },
       {
-        "id": "e343a3b3-7901-4ecf-836d-7a247bf553c9",
+        "id": "4f1f4093-b3ba-4542-8f7c-c8838c151dad",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1313,10 +1313,10 @@
         ]
       },
       {
-        "id": "c03e7fb7-072a-4b05-97c7-f92ce8dc30ee",
+        "id": "156a2193-85cc-4a28-8cce-03aafd8dd7a3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1326,10 +1326,10 @@
         ]
       },
       {
-        "id": "7ece7051-0652-4cdb-b8ca-b430c5f5fcde",
+        "id": "7408e38d-5493-4d91-ae8c-31d4231e0b45",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1339,10 +1339,10 @@
         ]
       },
       {
-        "id": "45f71061-cc37-4914-a48a-694d4674f1f4",
+        "id": "091c858e-208d-4ccd-9b6f-90e8968239a8",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1352,10 +1352,10 @@
         ]
       },
       {
-        "id": "1a998e45-d329-4eca-bbc7-79873944e7cd",
+        "id": "d918f0b2-df6e-4705-887a-61e957ee1421",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1365,10 +1365,10 @@
         ]
       },
       {
-        "id": "6832cc93-b7f5-4215-a0b1-d48f693f0fee",
+        "id": "717aaf65-6ec3-45f0-81f7-d9fc31c6a6a9",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1378,10 +1378,10 @@
         ]
       },
       {
-        "id": "db691045-16a2-40f8-a79e-3faa38fa1530",
+        "id": "093eb9d1-bdb0-43d1-95c9-e9c488f32441",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1391,10 +1391,10 @@
         ]
       },
       {
-        "id": "25c6e24c-a270-40df-a22f-f5ce8ee2da7b",
+        "id": "295fea9c-7628-4fa0-8aaf-43941a38fce4",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1404,10 +1404,10 @@
         ]
       },
       {
-        "id": "124e0ee7-4bd6-4485-929d-8c4de2104791",
+        "id": "3d747d5d-1fe0-435a-8321-318f5137d192",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1417,10 +1417,10 @@
         ]
       },
       {
-        "id": "b9c5a829-5b54-4e80-a583-53739681da89",
+        "id": "f15698e8-bb94-42fe-bf16-ed269aa791d5",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1430,10 +1430,10 @@
         ]
       },
       {
-        "id": "4380f02d-2c1f-4cd8-b792-b66bed152dc7",
+        "id": "3a1cb796-1860-44d3-a50b-e4bd7c61a367",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1443,10 +1443,10 @@
         ]
       },
       {
-        "id": "43404f55-b635-4855-9d26-db098fda0df6",
+        "id": "445e1b72-ed9f-4c92-aa1c-f657a40ef93d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1456,10 +1456,10 @@
         ]
       },
       {
-        "id": "0cde4a8b-a7e4-40e5-903f-1796d47cd276",
+        "id": "1b7e2160-58f7-4152-93bc-bb13cfefdf6d",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1469,10 +1469,10 @@
         ]
       },
       {
-        "id": "9152836f-6cbc-47b2-b064-f4e31b46d061",
+        "id": "f4afcf09-d826-49bb-b02c-d454656e770b",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1482,10 +1482,10 @@
         ]
       },
       {
-        "id": "7285ff51-f2f3-49af-8be5-3855e9b6d83e",
+        "id": "cbba5e55-9741-4d98-9802-36863d5f4f6a",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1495,10 +1495,10 @@
         ]
       },
       {
-        "id": "c2aaf6b7-472d-48c8-927b-4841b0c081de",
+        "id": "783c3863-84a0-4819-ac2a-0afad5fc5f30",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1508,10 +1508,10 @@
         ]
       },
       {
-        "id": "f2c4120a-546e-44d4-9cdd-872b0f0609e5",
+        "id": "79d75ae3-5238-4987-ad0b-1ccec994e041",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1521,10 +1521,10 @@
         ]
       },
       {
-        "id": "c6352acb-2067-47ba-a2d9-90d79de4cd10",
+        "id": "4542314a-2228-40d5-a3cb-497a56b21975",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1534,10 +1534,10 @@
         ]
       },
       {
-        "id": "e5c6910c-5d16-4c05-99ae-d4d9cbff5966",
+        "id": "d9e7e2e8-301e-4765-b7c5-e690195519c1",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1547,10 +1547,10 @@
         ]
       },
       {
-        "id": "c2eeeeaa-50db-43d1-ba7a-afa1f028e57f",
+        "id": "2a5d8e4e-c9b4-469d-9be9-a1429df7fa11",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1560,10 +1560,10 @@
         ]
       },
       {
-        "id": "d8b3437d-c2af-47dd-8f11-22ce229c18f2",
+        "id": "ca15874e-7a52-4cea-992d-2edf8c76f7b3",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1573,10 +1573,10 @@
         ]
       },
       {
-        "id": "13e35458-4661-4245-8338-f969030b6781",
+        "id": "ee6dc76b-83b5-424c-9579-2520a5757d70",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1586,10 +1586,10 @@
         ]
       },
       {
-        "id": "c9807244-2247-4f18-bbf9-d9cbbbd7790c",
+        "id": "f37a78e9-b8b2-4956-9505-9e66d9d1c30a",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1599,10 +1599,10 @@
         ]
       },
       {
-        "id": "b65e9764-594a-480d-a20c-11d426a302d5",
+        "id": "ad9dd3f1-1ce0-4eb0-867e-bde2ba0d5da9",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1612,10 +1612,10 @@
         ]
       },
       {
-        "id": "218947b6-9157-4450-9981-99a15bd44b6a",
+        "id": "ed05a2ee-bd95-4c16-8ff7-92967669f1e6",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1625,10 +1625,10 @@
         ]
       },
       {
-        "id": "d4d3bf46-9fab-4ab0-9342-cbe14dfba051",
+        "id": "4a5a57ef-9f2e-45c2-8d41-356887812a30",
         "mainValue": "moderate",
         "level": 2,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1638,10 +1638,10 @@
         ]
       },
       {
-        "id": "42e7711f-7d72-41a4-9b64-c98cad733040",
+        "id": "ea0f524c-3b4a-4494-8632-2c7d5f91d381",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1651,10 +1651,10 @@
         ]
       },
       {
-        "id": "c717451a-70a2-4f77-96ba-b619133cca88",
+        "id": "3ec88c15-e5ae-442b-9c7e-75702da69dd6",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1664,10 +1664,10 @@
         ]
       },
       {
-        "id": "1a2bcd4d-6f7a-4119-8248-d1770ff07800",
+        "id": "b8a35be9-ff8d-489d-a93d-d9b0267b70af",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1677,10 +1677,10 @@
         ]
       },
       {
-        "id": "5acdd24c-62f7-4284-afe8-6a76f74844f1",
+        "id": "8a7e8692-cc04-4d5a-a599-2a5729946b0d",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1690,10 +1690,10 @@
         ]
       },
       {
-        "id": "c18d89b8-4396-4380-a60e-e9e01557e8e7",
+        "id": "3c8e3288-606b-47a5-97ce-252f22dca2f7",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1703,10 +1703,10 @@
         ]
       },
       {
-        "id": "7118d7a9-dfed-40d1-be8c-2d7749608eb3",
+        "id": "99a2dee4-4ef9-4fb8-aaae-a7313a5414cd",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1716,10 +1716,10 @@
         ]
       },
       {
-        "id": "9eb666eb-86df-4d81-be40-2f34e63554f4",
+        "id": "61059888-72dd-4ea4-b671-d1caeb47a5c6",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1729,10 +1729,10 @@
         ]
       },
       {
-        "id": "3eba4cd6-6fc0-4154-8172-8fddce873e53",
+        "id": "2e4f31c9-197d-459a-a097-1205813ff3ca",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1742,10 +1742,10 @@
         ]
       },
       {
-        "id": "a282b2a4-198c-49c8-9da1-9cc71b2de604",
+        "id": "3aaec844-641a-4d6d-a4f7-075bdbd9e553",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1755,10 +1755,10 @@
         ]
       },
       {
-        "id": "32d6ad65-b43d-47b6-af5e-066f291d4042",
+        "id": "9cdd0942-d293-4cf7-bfdb-c5ae44c7993c",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1768,10 +1768,10 @@
         ]
       },
       {
-        "id": "f933137c-caf6-40f6-b4e7-ce999d75da40",
+        "id": "16edd98e-62e2-4524-beae-ef4f33d1c90b",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1781,10 +1781,10 @@
         ]
       },
       {
-        "id": "84c9c61c-85e7-44cb-9514-f1eb23e5feea",
+        "id": "1da28387-c887-4ea4-bb73-ab9e560022b5",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1794,10 +1794,10 @@
         ]
       },
       {
-        "id": "17afc014-c3c0-4fe1-a46c-a5ce394d699b",
+        "id": "87b8b060-eea7-4d60-aa37-b43fadbc111d",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1807,10 +1807,10 @@
         ]
       },
       {
-        "id": "387b3635-1f4a-4809-8c90-7706a1e229ad",
+        "id": "79c5cc0b-e8ea-4018-bba4-849783ac0266",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1820,10 +1820,10 @@
         ]
       },
       {
-        "id": "58eac1aa-2433-4b90-9ffd-3f2ffa408d7a",
+        "id": "f946c835-d1c1-43a6-9503-76a7bbe6a702",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1833,10 +1833,10 @@
         ]
       },
       {
-        "id": "399b71a5-003e-482f-91d5-cdb994ce5e52",
+        "id": "33069ca1-6b62-466b-b47e-8e98ae40a311",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1846,10 +1846,10 @@
         ]
       },
       {
-        "id": "1fb4d512-579b-4624-87e4-a5ef44a6a0a6",
+        "id": "ee65ae99-d0f3-478c-8621-9d68cac1f4cb",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1859,10 +1859,10 @@
         ]
       },
       {
-        "id": "275f8c80-a0d5-4c90-ae8d-746b508998a5",
+        "id": "c9300a25-6eba-4392-92af-46015584727f",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1872,10 +1872,10 @@
         ]
       },
       {
-        "id": "e4bd5aa1-66c9-414f-9e2a-9a5283b476b5",
+        "id": "debc97c4-36f1-429f-8088-d04d6aabab54",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1885,10 +1885,10 @@
         ]
       },
       {
-        "id": "68a51a63-8a44-4236-ad7f-ac2f4a34a4b9",
+        "id": "de85e77e-ced2-4a6d-9f04-77535ae8a2ad",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1898,10 +1898,10 @@
         ]
       },
       {
-        "id": "cf0b4ae1-11a8-48c8-82ed-71cc07e708e7",
+        "id": "5bfbcea2-e14c-42ce-8633-2cbb62436904",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1911,10 +1911,10 @@
         ]
       },
       {
-        "id": "e2094d39-8613-4c3e-9408-a430fa81bc94",
+        "id": "3a1b52e5-1bd0-4750-bf40-d248dd858fed",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1924,10 +1924,10 @@
         ]
       },
       {
-        "id": "c8994862-772d-467f-ae5f-616c0ae0bca2",
+        "id": "dfb2038f-e88b-4e35-91b4-c579010b3ba8",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1937,10 +1937,10 @@
         ]
       },
       {
-        "id": "2398ad97-732a-438e-be87-e0ffe8f805f4",
+        "id": "b2e14c72-e9da-473d-9094-1dfdda3d2213",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1950,10 +1950,10 @@
         ]
       },
       {
-        "id": "c2d7a4b8-f625-4a66-96c8-f7914307b3d2",
+        "id": "bc72b39c-bb5b-443f-b00d-e8d5b9a23ec8",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
@@ -1963,10 +1963,10 @@
         ]
       },
       {
-        "id": "078fbd2b-0f49-4463-9297-6fcb1c838e94",
+        "id": "3bb669bb-847e-4691-8daf-68c3889ab41f",
         "mainValue": "low",
         "level": 1,
-        "validFrom": "2026-12-29T16:00:00Z",
+        "validFrom": "2026-12-30T07:00:00Z",
         "validUntil": "2026-12-30T16:00:00Z",
         "regions": [
           {
